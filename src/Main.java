@@ -24,30 +24,36 @@ public class Main {
         }
 
         System.out.println("Задача 3");
-        int year = 2012;
-        if (((year % 4) == 0) || (((year % 400 == 0)) && ((year % 100) != 0))){
-            System.out.println(year + "год является високосным");
+        int year = 2000;
+        if ((year % 4 == 0 && year % 100 != 0) && (year % 400 != 0)) {
+            System.out.println(year + " год является високосным");
         } else {
             System.out.println(year + " год не является високосным");
         }
+
+
         System.out.println("Задача 4");
-        int deliveryDistance = 155;
+
+
+        int deliveryDistance = 55;
         int deliveryTime = 1;
-        if (deliveryDistance > 20){
-            deliveryTime ++;
-        }
-        if (deliveryDistance > 60) {
-            deliveryTime ++;
-        }
+
         if (deliveryDistance > 100) {
             System.out.println("Доставки нет");
-            deliveryTime = 0;
-        }
-        if (deliveryTime> 0){
+        } else {
+            if (deliveryDistance > 20) {
+                deliveryTime++;
+            }
+            if (deliveryDistance > 60) {
+                deliveryTime++;
+            }
             System.out.println("Потребуется дней: " + deliveryTime);
         }
 
-         System.out.println("Задача 5");
+
+
+
+        System.out.println("Задача 5");
         int  monthNumber = 11;
         switch (monthNumber) {
             case 1, 2, 12:
